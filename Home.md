@@ -6,11 +6,12 @@
 В главном меню представлены следующие функции:
 
 1. [Случайный рецепт](https://github.com/Martell805/RecipeBot/wiki/Случайный-рецепт)
-2. Поиск рецепта по названию
-3. Поиск рецепта по категории
-4. Добавить рецепт
-5. Топ 5 рецептов
-6. Подписка на рассылку рецептов
-7. Кулинарный словарь
+2. [Поиск рецепта по названию](https://github.com/Martell805/RecipeBot/wiki/Поиск-рецепта-по-названию)
+3. [Поиск рецепта по категории](https://github.com/Martell805/RecipeBot/wiki/Поиск-рецепта-по-категории)
+4. [Добавить рецепт](https://github.com/Martell805/RecipeBot/wiki/Добавить-рецепт)
+5. [Топ рецептов](https://github.com/Martell805/RecipeBot/wiki/Топ-рецептов)
+6. [Избранные рецепты](https://github.com/Martell805/RecipeBot/wiki/Избранные-рецепты)
+7. [Подписка на рассылку рецептов](https://github.com/Martell805/RecipeBot/wiki/Подписка-на-рассылку-рецептов)
+8. [Кулинарный словарь](https://github.com/Martell805/RecipeBot/wiki/Кулинарный-словарь)
 
 
